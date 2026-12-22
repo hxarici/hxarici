@@ -246,6 +246,8 @@ def main():
         row.append(f'<a href="{escape(url, quote=True)}">{picture(f"link-{i + 1}", label, "")}</a>')
     if row:
         parts.append("\n".join(row))
+    if P.get("bottom_space"):  # README ile GitHub'ın kendi bölümleri arasındaki boş satırlar
+        parts.append("<br>" * P["bottom_space"])
     (root / "README.md").write_text("\n\n".join(f"<p>{p}</p>" for p in parts) + "\n", encoding="utf-8", newline="\n")
 
 
