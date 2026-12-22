@@ -1,0 +1,24 @@
+name: Update profile
+on:
+  schedule:
+    - cron: "17 3 * * *" # 06:17 Europe/Istanbul
+  workflow_dispatch:
+  push:
+    paths: [profile.json, portrait.json, "scripts/**", ".github/workflows/update.yml"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/fetch.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python3 scripts/build.py
+      - run: |
+          git add README.md assets data.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update profile cards"
+          git push
