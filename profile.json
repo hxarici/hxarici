@@ -1,0 +1,30 @@
+{
+  "login": "hxarici",
+  "name_rows": ["HASAN", "ARICI"],
+  "tagline": "Computer engineer",
+  "place": "Çukurova University, Türkiye",
+  "about": [
+    ["building AI agent workflows", "now"],
+    ["building for the web", "2026"],
+    ["init: joined GitHub", "2024"]
+  ],
+  "stack": [
+    ["javascript", "JavaScript", "#F7DF1E"],
+    ["typescript", "TypeScript", "#3178C6"],
+    ["python", "Python", "#3776AB"],
+    ["html5", "HTML", "#E34F26"],
+    ["css", "CSS", "#663399"],
+    ["git", "Git", "#F05032"],
+    ["pytest", "pytest", "#0A9EDC"],
+    ["claude", "Claude Code", "#D97757"]
+  ],
+  "projects": [
+    {
+      "repo": "cen227-spor-salonu",
+      "title": "PulseFit",
+      "text": ["Four-page gym site in Turkish: class finder, coach profiles,", "weekly schedule and a membership form. No build step."],
+      "tags": ["JavaScript", "HTML", "CSS"]
+    }
+  ],
+  "links": []
+}
