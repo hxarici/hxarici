@@ -4,9 +4,9 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack: JavaScript, TypeScript, Python, HTML, CSS, Git, pytest, Claude Code"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Last 12 months: 67 contributions, 22 commits, 19 active days, 11 best day, 3 best streak"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Last 12 months: 68 contributions, 22 commits, 20 active days, 11 best day, 4 best streak"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Contribution calendar: 67 contributions in the last 12 months"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Contribution calendar: 68 contributions in the last 12 months"></picture></p>
 
 <p><a href="https://github.com/hxarici/cen227-spor-salonu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><img src="assets/project-1-light.svg" width="100%" alt="PulseFit: Four-page gym site in Turkish: class finder, coach profiles, weekly schedule and a membership form. No build step."></picture></a></p>
 
